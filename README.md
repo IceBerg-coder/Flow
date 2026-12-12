@@ -1,3 +1,12 @@
+# EmberTube
+
+A personal fork of [Flow](https://github.com/Flow-Tube/Flow), rebranded as EmberTube:
+own package ID, ember icon and theme, Burmese-first touches to come. All credit for the
+app itself goes to the Flow project; this fork tracks upstream and layers a thin
+rebrand on top. GPL-3.0, same as upstream.
+
+---
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://assets.flow-tube.org/v1/banners/flow-android-dark.svg">
