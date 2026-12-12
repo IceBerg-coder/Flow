@@ -28,6 +28,7 @@ import androidx.compose.ui.text.font.FontFamily
 enum class ThemeMode {
     SYSTEM,
     DARK,
+    EMBER,
     MONOCHROME,
     CATPPUCCIN,
     GREEN_APPLE,

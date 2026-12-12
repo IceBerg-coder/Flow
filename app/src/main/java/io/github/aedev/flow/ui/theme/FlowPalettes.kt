@@ -42,6 +42,34 @@ object FlowPalettes {
                             error = Color(0xFFEF5350),
                         ),
                 ),
+            ThemeMode.EMBER to
+                PalettePair(
+                    id = "ember",
+                    light =
+                        PaletteSeed(
+                            primary = Color(0xFFC2531B),
+                            onPrimary = Color(0xFFFFFFFF),
+                            secondary = Color(0xFF8A5A2B),
+                            background = Color(0xFFFBF6EF),
+                            surface = Color(0xFFF3E9DC),
+                            onSurface = Color(0xFF2A1D12),
+                            onSurfaceVariant = Color(0xFF6E5A48),
+                            outline = Color(0xFFDCC9B4),
+                            error = Color(0xFFB3261E),
+                        ),
+                    dark =
+                        PaletteSeed(
+                            primary = Color(0xFFF07F3C),
+                            onPrimary = Color(0xFF2A1200),
+                            secondary = Color(0xFFE8A15C),
+                            background = Color(0xFF171310),
+                            surface = Color(0xFF241C16),
+                            onSurface = Color(0xFFF5EBE0),
+                            onSurfaceVariant = Color(0xFFC9B8A6),
+                            outline = Color(0xFF4A3A2C),
+                            error = Color(0xFFFFB4AB),
+                        ),
+                ),
             ThemeMode.MONOCHROME to
                 PalettePair(
                     id = "monochrome",
